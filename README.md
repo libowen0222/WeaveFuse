@@ -4,7 +4,7 @@
 
 # WeaveFuse — Data and Evaluation Utilities
 
-This repository accompanies the manuscript *WeaveFuse: Knowledge-Unit-Level Model
+This repository accompanies the manuscript *WeaveFuse: Coordinate-Level Knowledge
 Fusion with Dual-Signal Knowledge-Integrity Screening for One-Shot Federated
 Learning*, currently under review. It provides the data-partition utilities, the
 evaluation helpers, and the protocol definitions needed to understand how the
@@ -109,8 +109,8 @@ BibTeX entry and machine-readable metadata:
 
 ```bibtex
 @article{weavefuse,
-  author  = {Li, Bowen and Lu, Yu and Jiang, Nan},
-  title   = {{WeaveFuse}: Knowledge-Unit-Level Model Fusion with Dual-Signal
+  author  = {Li, Bowen and Lu, Yu and Jiang, Nan and Yin, Haibing and Deng, Qingrui and Zhao, Weishen},
+  title   = {{WeaveFuse}: Coordinate-Level Knowledge Fusion with Dual-Signal
              Knowledge-Integrity Screening for One-Shot Federated Learning},
   journal = {Knowledge-Based Systems},
   year    = {2026},

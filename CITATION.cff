@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper listed below."
 type: software
-title: "WeaveFuse: Knowledge-Unit-Level Model Fusion with Dual-Signal Knowledge-Integrity Screening for One-Shot Federated Learning"
+title: "WeaveFuse: Coordinate-Level Knowledge Fusion with Dual-Signal Knowledge-Integrity Screening for One-Shot Federated Learning"
 abstract: >-
   Reference implementation utilities for constructing the WeaveFuse benchmark:
   deterministic data partitioning, evaluation helpers, model template, and seed
@@ -16,6 +16,15 @@ authors:
   - family-names: Jiang
     given-names: Nan
     orcid: "https://orcid.org/0009-0002-9428-1247"
+  - family-names: Yin
+    given-names: Haibing
+    orcid: "https://orcid.org/0000-0002-3025-0938"
+  - family-names: Deng
+    given-names: Qingrui
+    orcid: "https://orcid.org/0009-0007-9214-5096"
+  - family-names: Zhao
+    given-names: Weishen
+    orcid: "https://orcid.org/0009-0002-9406-7267"
 repository-code: "https://github.com/libowen0222/WeaveFuse"
 url: "https://github.com/libowen0222/WeaveFuse"
 license: MIT
