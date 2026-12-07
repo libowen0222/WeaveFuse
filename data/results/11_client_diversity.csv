@@ -1,0 +1,10 @@
+dataset,seed,pairwise_diversity
+adult,2026,0.181815
+adult,2027,0.170386
+adult,2028,0.186967
+california_housing,2026,0.747899
+california_housing,2027,0.746781
+california_housing,2028,0.626921
+communities_crime,2026,0.272929
+communities_crime,2027,0.203165
+communities_crime,2028,0.229507

@@ -1,4 +1,4 @@
-<h2 align="center"><b>The complete code repository will be made public after the paper is accepted.<br>Readers are welcome to download and cite it.</b></h2>
+<h2 align="center"><b>The complete experimental dataset is available now under <code>data/</code>.<br>The complete code repository will be made public after the paper is accepted.<br>Readers are welcome to download and cite it.</b></h2>
 
 ---
 
@@ -36,6 +36,29 @@ paper, but not to reproduce the reported model.
 └── tests/            smoke, flow and determinism checks for released components
 ```
 
+## Dataset
+
+The complete experimental dataset is provided under [`data/`](data/). Start with
+[`data/DATA_GUIDE.md`](data/DATA_GUIDE.md), which maps every result file to the
+paper table or figure and lists the headline number it backs.
+
+```
+data/
+├── DATA_GUIDE.md      experiment → paper-table/figure map, with headline numbers
+├── raw/               original public datasets (California Housing, Communities and Crime, Adult; UCI)
+├── results/           paper-level consolidated tables (E1–E10) + raw per-run outputs
+└── results_new/       reviewer-requested additions
+    ├── authority/     calibrated authority-map dumps
+    ├── m3/            adaptive-attack proxy control
+    ├── cifar10/       CNN granularity ladder + label inversion + BadNets
+    ├── cifar10_tol015/epsilon-retune confirmation run
+    ├── trusted/       trusted-round compromise (raw + per-dataset summary)
+    └── permutation/   permutation-alignment experiment
+```
+
+The raw datasets are redistributed here for convenience with attribution to their
+original UCI sources; they remain under their original terms.
+
 ### Included
 
 | Area | Description |
@@ -59,9 +82,9 @@ These components will be released in full upon acceptance.
 
 ## Data preparation
 
-All commands are run from the repository root. Raw datasets are not
-redistributed. Download them from their public sources and place them under
-`data/raw/` as described in the manuscript.
+All commands are run from the repository root. The raw datasets are included
+under `data/raw/` (see `data/DATA_GUIDE.md` for sources and attribution); they
+can also be downloaded from their original public sources.
 
 ```bash
 export WV_DATA_SEED=0

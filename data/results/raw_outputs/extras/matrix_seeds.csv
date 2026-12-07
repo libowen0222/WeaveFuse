@@ -1,0 +1,10 @@
+dataset,seed_a,seed_b,weight_correlation
+california_housing,2026,2027,0.018044
+california_housing,2026,2028,0.012482
+california_housing,2027,2028,0.018814
+communities_crime,2026,2027,0.852065
+communities_crime,2026,2028,0.853207
+communities_crime,2027,2028,0.857855
+adult,2026,2027,0.973189
+adult,2026,2028,0.973353
+adult,2027,2028,0.973515

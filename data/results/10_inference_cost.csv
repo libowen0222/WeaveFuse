@@ -1,0 +1,10 @@
+dataset,seed,single_ms,ensemble4_ms,ratio
+adult,2026,0.1561,0.5713,3.66
+adult,2027,0.152,0.5865,3.859
+adult,2028,0.147,0.5819,3.958
+california_housing,2026,0.1936,0.7263,3.751
+california_housing,2027,0.1955,0.7597,3.886
+california_housing,2028,0.1766,0.6931,3.926
+communities_crime,2026,0.1743,0.6455,3.703
+communities_crime,2027,0.1645,0.6601,4.012
+communities_crime,2028,0.1659,0.6771,4.08

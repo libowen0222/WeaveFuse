@@ -1,11 +1,5 @@
-# Data and generated outputs are not part of the public review snapshot.
-data/
-outputs/
-results/
-*.npz
-*.csv
-*.json
-*.pkl
+# Caches and transient outputs are not committed.
 __pycache__/
 *.pyc
 .DS_Store
+/outputs/

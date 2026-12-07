@@ -1,0 +1,7 @@
+dataset,seed,mode,status,test_metric
+california_housing,2026,naive,shape-mismatch (expected),
+california_housing,2026,mapped,ok,1.137827
+california_housing,2027,naive,shape-mismatch (expected),
+california_housing,2027,mapped,ok,1.133488
+california_housing,2028,naive,shape-mismatch (expected),
+california_housing,2028,mapped,ok,1.140238

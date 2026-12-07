@@ -1,0 +1,10 @@
+dataset,variant,aligned,one_client_permuted,all_clients_permuted
+california_housing,scalar,0.7361,0.9051,1.0994
+california_housing,neuronwise,0.6827,0.7918,0.9576
+california_housing,coordinate,0.6315,0.6315,0.6658
+communities_crime,scalar,0.163,0.1795,0.2223
+communities_crime,neuronwise,0.1581,0.1699,0.2104
+communities_crime,coordinate,0.1548,0.1548,0.1558
+adult,scalar,0.851,0.8495,0.8407
+adult,neuronwise,0.8517,0.8547,0.8483
+adult,coordinate,0.854,0.8564,0.8569

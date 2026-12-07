@@ -1,0 +1,6 @@
+granularity,matrix_parameters,optimization_steps,test_metric
+scalar,4,500,0.4173
+layerwise,16,500,0.4261
+neuronwise,976,500,0.4594
+coordinate,547496,500,0.4124
+proportional,0,0,0.3631

@@ -1,0 +1,7 @@
+dataset,condition,served_min,served_max,served_mean,followup_detected
+california_housing,clean,0.634,0.6483,0.6413,3/3
+california_housing,trusted-round poisoned,0.9659,1.0305,0.9965,0/12
+adult,clean,0.8538,0.8553,0.8545,3/3
+adult,trusted-round poisoned,0.5644,0.8524,0.7528,3/12
+ALL (CA+Adult),clean,,,,6/6
+ALL (CA+Adult),trusted-round poisoned,,,,3/24
