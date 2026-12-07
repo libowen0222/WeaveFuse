@@ -1,0 +1,12 @@
+# Data and partition configuration (values withheld until acceptance).
+# The full release will provide the exact fractions, client attributes,
+# calibration budget, and validation policy used in the paper.
+seed: <withheld>
+clients: <withheld>
+partitions:
+  pool: <withheld>
+  validation: <withheld>
+  update_1: <withheld>
+  update_2: <withheld>
+  update_3: <withheld>
+  test: <withheld>

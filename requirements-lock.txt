@@ -1,0 +1,14 @@
+# Review-snapshot dependency lock (direct dependencies only; exact transitive
+# versions will be included in the post-acceptance release).
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.1
+torch==2.15.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+tqdm==4.70.1
+filelock==4.3.0
+joblib==1.6.0
+pillow==13.0.0
+python-dateutil==2.9.0
+pyyaml==6.0.4

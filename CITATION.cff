@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper listed below."
+type: software
+title: "WeaveFuse: Knowledge-Unit-Level Model Fusion with Dual-Signal Knowledge-Integrity Screening for One-Shot Federated Learning"
+abstract: >-
+  Reference implementation utilities for constructing the WeaveFuse benchmark:
+  deterministic data partitioning, evaluation helpers, model template, and seed
+  handling used in the companion manuscript.
+authors:
+  - family-names: Li
+    given-names: Bowen
+    orcid: "https://orcid.org/0009-0001-2277-8652"
+  - family-names: Lu
+    given-names: Yu
+    orcid: "https://orcid.org/0000-0001-5208-7919"
+  - family-names: Jiang
+    given-names: Nan
+    orcid: "https://orcid.org/0009-0002-9428-1247"
+repository-code: "https://github.com/libowen0222/WeaveFuse"
+url: "https://github.com/libowen0222/WeaveFuse"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-07
+keywords:
+  - federated learning
+  - one-shot model fusion
+  - knowledge integrity
+  - poisoning detection
+  - model merging

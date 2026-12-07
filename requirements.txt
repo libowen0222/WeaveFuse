@@ -1,0 +1,8 @@
+# Python 3.11. Direct dependencies used and validated in this project.
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.1
+torch==2.15.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+tqdm==4.70.1
